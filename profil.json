@@ -1,0 +1,164 @@
+{
+  "character": "Greatshock Hurts",
+  "url": "https://worldofwarcraft.blizzard.com/de-de/forever/eu/armory/character/greatshock-hurts",
+  "race": "Orc",
+  "class": "Schamanin",
+  "level": 34,
+  "spec": "Verstärkung",
+  "points": 25,
+  "talents": [
+    [
+      "Donnernde Stöße",
+      3
+    ],
+    [
+      "Wissen der Ahnen",
+      5
+    ],
+    [
+      "Geistige Gewandtheit",
+      3
+    ],
+    [
+      "Elementarwaffen",
+      3
+    ],
+    [
+      "Schamanistischer Fokus",
+      1
+    ],
+    [
+      "Schlaghagel",
+      2
+    ],
+    [
+      "Sturmschlag",
+      1
+    ],
+    [
+      "Verbesserter Geisterwolf",
+      2
+    ],
+    [
+      "Waffen der Geister",
+      1
+    ],
+    [
+      "Geistige Schnelligkeit",
+      2
+    ],
+    [
+      "Verbesserter Sturmschlag",
+      2
+    ]
+  ],
+  "slots": [
+    "Kopf",
+    "Hals",
+    "Schultern",
+    "Rücken",
+    "Brust",
+    "Handgelenke",
+    "Hände",
+    "Taille",
+    "Beine",
+    "Füße",
+    "Ring 1",
+    "Ring 2",
+    "Schmuck 1",
+    "Schmuck 2",
+    "Waffenhand",
+    "Totem",
+    "Nebenhand"
+  ],
+  "gear": [
+    {
+      "id": null,
+      "name": "Kapuzenkutte",
+      "enchant": ""
+    },
+    {
+      "id": null,
+      "name": "Thermapluggs Ehrenmedaille",
+      "enchant": ""
+    },
+    {
+      "id": null,
+      "name": "Gegerbte Schulterpolster",
+      "enchant": ""
+    },
+    {
+      "id": null,
+      "name": "Wildjäger-Umhang",
+      "enchant": ""
+    },
+    {
+      "id": null,
+      "name": "Brustschutz des Träumers",
+      "enchant": "Intelligenz +4"
+    },
+    {
+      "id": null,
+      "name": "Armschienen des Technikers",
+      "enchant": ""
+    },
+    {
+      "id": null,
+      "name": "Handschuhe des Giftzahns",
+      "enchant": ""
+    },
+    {
+      "id": null,
+      "name": "Deftkin-Gürtel",
+      "enchant": ""
+    },
+    {
+      "id": null,
+      "name": "Ferinen-Gamaschen",
+      "enchant": ""
+    },
+    {
+      "id": null,
+      "name": "Pfadfinderfußpolster der Bestie",
+      "enchant": "Ausdauer +3"
+    },
+    {
+      "id": null,
+      "name": "Aufgeladenes Zahnrad der Bestie",
+      "enchant": ""
+    },
+    {
+      "id": null,
+      "name": "Schleife der Aufopferung",
+      "enchant": ""
+    },
+    {
+      "id": null,
+      "name": "Frei",
+      "enchant": ""
+    },
+    {
+      "id": null,
+      "name": "Frei",
+      "enchant": ""
+    },
+    {
+      "id": null,
+      "name": "Großaxt des Verlassenen",
+      "enchant": "Waffenschaden +4"
+    },
+    {
+      "id": null,
+      "name": "Totem der Geladenen Flammen",
+      "enchant": ""
+    },
+    {
+      "id": null,
+      "name": "Frei",
+      "enchant": ""
+    }
+  ],
+  "date": "29.12.2026, 14:06",
+  "stamp": 1798549581288,
+  "source": "Blizzard-Arsenal · EU"
+}
