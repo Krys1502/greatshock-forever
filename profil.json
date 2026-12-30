@@ -3,9 +3,9 @@
   "url": "https://worldofwarcraft.blizzard.com/de-de/forever/eu/armory/character/greatshock-hurts",
   "race": "Orc",
   "class": "Schamanin",
-  "level": 34,
+  "level": 35,
   "spec": "Verstärkung",
-  "points": 25,
+  "points": 26,
   "talents": [
     [
       "Donnernde Stöße",
@@ -50,6 +50,10 @@
     [
       "Verbesserter Sturmschlag",
       2
+    ],
+    [
+      "Waffe des Mahlstroms",
+      1
     ]
   ],
   "slots": [
@@ -158,7 +162,7 @@
       "enchant": ""
     }
   ],
-  "date": "29.12.2026, 14:35",
-  "stamp": 1798551327880,
+  "date": "30.12.2026, 09:11",
+  "stamp": 1798618315405,
   "source": "Blizzard-Arsenal · EU"
 }
