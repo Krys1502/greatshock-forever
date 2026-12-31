@@ -3,9 +3,19 @@
   "url": "https://worldofwarcraft.blizzard.com/de-de/forever/eu/armory/character/greatshock-hurts",
   "race": "Orc",
   "class": "Schamanin",
-  "level": 35,
+  "level": 36,
   "spec": "Verstärkung",
-  "points": 26,
+  "points": 27,
+  "distribution": [
+    [
+      "Verstärkung",
+      26
+    ],
+    [
+      "Wiederherstellung",
+      1
+    ]
+  ],
   "talents": [
     [
       "Donnernde Stöße",
@@ -54,6 +64,10 @@
     [
       "Waffe des Mahlstroms",
       1
+    ],
+    [
+      "Gezeitenfokus",
+      1
     ]
   ],
   "slots": [
@@ -98,13 +112,13 @@
     },
     {
       "id": null,
-      "name": "Brustschutz des Träumers",
+      "name": "Gewand der gefallenen Teufelsborke",
       "enchant": "Intelligenz +4"
     },
     {
       "id": null,
       "name": "Armschienen des Technikers",
-      "enchant": ""
+      "enchant": "Ausdauer +4"
     },
     {
       "id": null,
@@ -148,7 +162,7 @@
     },
     {
       "id": null,
-      "name": "Großaxt des Verlassenen",
+      "name": "Schlagstab",
       "enchant": "Waffenschaden +4"
     },
     {
@@ -162,7 +176,7 @@
       "enchant": ""
     }
   ],
-  "date": "30.12.2026, 09:11",
-  "stamp": 1798618315405,
+  "date": "31.12.2026, 17:25",
+  "stamp": 1798734358719,
   "source": "Blizzard-Arsenal · EU"
 }
